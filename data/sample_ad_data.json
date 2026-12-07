@@ -1,0 +1,118 @@
+{
+  "domain": {
+    "name": "lab.local",
+    "domain_controller": "DC01",
+    "functional_level": "Windows Server 2022"
+  },
+
+  "users": [
+    {
+      "username": "admin01",
+      "display_name": "Lab Administrator",
+      "email": "admin01@lab.local",
+      "enabled": true,
+      "password_never_expires": true,
+      "privileged": true,
+      "last_logon": "2026-08-18"
+    },
+    {
+      "username": "john.doe",
+      "display_name": "John Doe",
+      "email": "john.doe@lab.local",
+      "enabled": true,
+      "password_never_expires": false,
+      "privileged": false,
+      "last_logon": "2026-08-17"
+    },
+    {
+      "username": "alice.smith",
+      "display_name": "Alice Smith",
+      "email": "alice.smith@lab.local",
+      "enabled": true,
+      "password_never_expires": true,
+      "privileged": false,
+      "last_logon": "2026-07-20"
+    },
+    {
+      "username": "old.user",
+      "display_name": "Old User",
+      "email": "old.user@lab.local",
+      "enabled": false,
+      "password_never_expires": false,
+      "privileged": true,
+      "last_logon": "2025-01-10"
+    }
+  ],
+
+  "groups": [
+    {
+      "name": "Domain Admins",
+      "description": "Highly privileged administrative group",
+      "privileged": true,
+      "member_count": 3
+    },
+    {
+      "name": "IT Team",
+      "description": "IT support group",
+      "privileged": false,
+      "member_count": 5
+    },
+    {
+      "name": "HR Team",
+      "description": "Human resources group",
+      "privileged": false,
+      "member_count": 3
+    },
+    {
+      "name": "Empty Security Group",
+      "description": "Unused security group",
+      "privileged": false,
+      "member_count": 0
+    }
+  ],
+
+  "computers": [
+    {
+      "hostname": "DC01",
+      "operating_system": "Windows Server 2022",
+      "enabled": true,
+      "last_logon": "2026-08-19",
+      "stale": false
+    },
+    {
+      "hostname": "PC01",
+      "operating_system": "Windows 11",
+      "enabled": true,
+      "last_logon": "2026-08-15",
+      "stale": false
+    },
+    {
+      "hostname": "PC02",
+      "operating_system": "Windows 10",
+      "enabled": true,
+      "last_logon": "2025-03-10",
+      "stale": true
+    },
+    {
+      "hostname": "OLD-PC",
+      "operating_system": "Windows 10",
+      "enabled": false,
+      "last_logon": "2024-06-01",
+      "stale": true
+    }
+  ],
+  "memberships": [
+    {
+        "username": "admin01",
+        "group": "Domain Admins"
+    },
+    {
+        "username": "john.doe",
+        "group": "IT Team"
+    },
+    {
+        "username": "alice.smith",
+        "group": "HR Team"
+    }
+  ]
+}

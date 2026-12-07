@@ -1,0 +1,23 @@
+# secrets and local config: never commit
+.env
+.auth_secret
+.streamlit/secrets.toml
+
+# real directory data read from your domain controller
+data/ldap_snapshot.json
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local databases
+*.db
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

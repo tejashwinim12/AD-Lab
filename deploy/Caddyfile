@@ -1,0 +1,19 @@
+# HTTPS in front of the dashboard.
+# SITE_ADDRESS comes from .env (default: localhost).
+# "tls internal" = Caddy's own local certificate authority; browsers warn
+# until you trust its root certificate (see docs/DEPLOYMENT.md).
+
+{$SITE_ADDRESS:localhost} {
+	tls internal
+	encode gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+
+	reverse_proxy frontend:8501
+}
