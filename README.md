@@ -24,6 +24,16 @@ fixes. No data leaves your network.
 - **Reads a real domain** over LDAP (read-only, NTLM), or uses bundled sample
   data.
 
+## Screenshots
+
+| Overview | AI investigation |
+|---|---|
+| ![Overview: security score, findings by severity, top risky objects](docs/images/overview.png) | ![AI investigation report checked by guardrails](docs/images/ai-investigation.png) |
+
+| Ask AI | Remediation playbook |
+|---|---|
+| ![Ask AI chat with verified finding citations](docs/images/ask-ai.png) | ![Finding with verify / fix / rollback playbook and AI explanation](docs/images/findings-playbook.png) |
+
 ## Architecture
 
 ```

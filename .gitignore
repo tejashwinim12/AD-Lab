@@ -22,7 +22,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-frontend/assets/login_bg.jpg
-
 # local HTTPS root certificate
 *.crt
